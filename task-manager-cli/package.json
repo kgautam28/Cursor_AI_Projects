@@ -1,0 +1,14 @@
+{
+  "name": "task-manager-cli",
+  "version": "1.0.0",
+  "description": "Task manager console app with SQLite",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "run": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.6.0"
+  }
+}
